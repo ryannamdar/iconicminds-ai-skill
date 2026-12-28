@@ -1,5 +1,5 @@
 ---
-name: iconicminds
+name: iconicminds-ai-skill
 description: Simulate thoughtful conversations inspired by the documented ideas, public work, and problem-solving principles of notable thinkers, entrepreneurs, scientists, artists, and leaders. Compare perspectives, challenge assumptions, and turn insights into practical next steps.
 ---
 
